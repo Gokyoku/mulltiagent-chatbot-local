@@ -1,7 +1,7 @@
 from database.setup_postgres import get_db
 from database.table.table_postgres import type_contract, contract, contract_history_mess, session
 from fastapi import APIRouter, UploadFile, File, HTTPException
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from sqlalchemy import select, delete
 import re
 from docx import Document
